@@ -1,5 +1,25 @@
 ## Upcoming Changes (unreleased)
 
+## 0.6.6 - November 3, 2016
+- allowing to pass ```strict: true``` to validator
+- added ```raw_national``` method for returning unformatted national number part of international number
+
+## 0.6.5 - August 25, 2016
+- allowing + in the beginning of number when strict check is on
+
+## 0.6.4 - August 25, 2016
+- updated data
+
+## 0.6.3 - August 8, 2016
+- fixing to override default country when + passed in the beginning of phone
+- fixed error when int passed as phone number
+- fixed error when ```";"``` passed as phone number
+- fixed ```area_code``` method behaviour
+- changed documentation to yard
+
+## 0.6.2 - June 14, 2016
+- fixed bug in ```international``` method when no country can be defined
+
 ## 0.6.1 - June 4, 2016
 - updated data
 - added method ```full_national``` which returns national number with extension

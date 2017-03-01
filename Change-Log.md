@@ -1,5 +1,15 @@
 ## Upcoming Changes (unreleased)
 
+## 0.6.10 - March 1, 2017
+- updated data
+- added ```Phone.to_s``` method, it will return ```e164``` in case number is valid or ```original``` otherwise
+- added ```Phonelib.vanity_conversion``` setting, that defines whether to convert chars in phone number to appropriate numbers. Default is ```false```
+
+## 0.6.9 - January 18, 2017
+- fixed missing spaces in ```geo_name``` method results
+- added ```:country_specifier``` parameter to validator, allows to specify country for validation (PR #97)
+- added ```Phonelib.override_phone_data``` for defining a file holding exceptions for google's libphonenumber library's data (PR #96)
+
 ## 0.6.8 - November 28, 2016
 - updated data
 
